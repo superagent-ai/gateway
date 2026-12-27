@@ -66,8 +66,8 @@ commented examples of every option).
   unrecognized; default `main`, `reject` to 404).
 - `providers:` only for endpoints the built-in presets don't cover. Presets
   (openrouter, openai, anthropic, moonshot, fireworks, together, groq,
-  deepinfra, deepseek, mistral, xai, cerebras, ollama, azure) imply base URL
-  and key env var.
+  greenpt, deepinfra, deepseek, mistral, xai, cerebras, ollama, azure) imply
+  base URL and key env var.
 - Known model families get capabilities from the quirk table in
   `src/schema.rs` (e.g. Kimi: `temperature`/`top_p` stripped because the API
   rejects them, reasoning preserved across tool turns, vision enabled).
