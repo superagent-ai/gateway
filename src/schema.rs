@@ -196,6 +196,11 @@ fn provider_preset(name: &str) -> Option<(ProviderKind, Option<&'static str>, &'
             Some("https://api.groq.com/openai/v1"),
             "GROQ_API_KEY",
         )),
+        "greenpt" => Some((
+            OpenaiCompatible,
+            Some("https://api.greenpt.ai/v1"),
+            "GREENPT_API_KEY",
+        )),
         "deepinfra" => Some((
             OpenaiCompatible,
             Some("https://api.deepinfra.com/v1/openai"),
@@ -1165,6 +1170,7 @@ clients: { claude_code: { main: kimi } }
                 "TOGETHER_API_KEY",
             ),
             ("groq", "https://api.groq.com/openai/v1", "GROQ_API_KEY"),
+            ("greenpt", "https://api.greenpt.ai/v1", "GREENPT_API_KEY"),
             ("ollama", "http://localhost:11434/v1", "OLLAMA_API_KEY"),
         ] {
             let p = resolve_provider(name, None).unwrap();

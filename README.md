@@ -128,6 +128,7 @@ Known providers imply their base URL and key env var:
 | `fireworks`  | `FIREWORKS_API_KEY`  |                                      |
 | `together`   | `TOGETHER_API_KEY`   |                                      |
 | `groq`       | `GROQ_API_KEY`       |                                      |
+| `greenpt`    | `GREENPT_API_KEY`     | EU endpoint, e.g. `greenpt/deepseek-v4.1-flash-1214` or `greenpt/glm-5.4` |
 | `deepinfra`  | `DEEPINFRA_API_KEY`  |                                      |
 | `deepseek`   | `DEEPSEEK_API_KEY`   |                                      |
 | `mistral`    | `MISTRAL_API_KEY`    |                                      |

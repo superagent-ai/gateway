@@ -31,6 +31,7 @@ server:
 #   groq       (GROQ_API_KEY)         deepinfra (DEEPINFRA_API_KEY)
 #   deepseek   (DEEPSEEK_API_KEY)     mistral   (MISTRAL_API_KEY)
 #   xai        (XAI_API_KEY)          cerebras  (CEREBRAS_API_KEY)
+#   greenpt    (GREENPT_API_KEY)
 #   ollama     (localhost:11434, no key)
 #   azure      (AZURE_AI_API_KEY, needs `resource:` below)
 #
